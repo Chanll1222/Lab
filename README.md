@@ -1,3 +1,1 @@
-"# Lab" 
-"# Lab" 
-"# Lab" 
+Just Lab's Code and Output
